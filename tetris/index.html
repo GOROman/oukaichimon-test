@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Tetris</h1>
+      </header>
+      <main class="game-layout">
+        <section class="sidebar left">
+          <div class="panel">
+            <h2>Hold</h2>
+            <canvas id="hold" width="120" height="120"></canvas>
+          </div>
+          <div class="panel controls">
+            <h2>Controls</h2>
+            <ul>
+              <li>←/→: Move</li>
+              <li>↓: Soft drop</li>
+              <li>↑ or X: Rotate CW</li>
+              <li>Z: Rotate CCW</li>
+              <li>Space: Hard drop</li>
+              <li>C: Hold</li>
+              <li>P: Pause/Resume</li>
+              <li>R: Restart</li>
+            </ul>
+          </div>
+        </section>
+        <section class="board-wrap">
+          <canvas id="board" width="320" height="640"></canvas>
+          <div id="overlay" class="overlay hidden">
+            <div class="overlay-inner">
+              <div id="overlay-text">Paused</div>
+              <button id="btn-resume" class="btn">Resume</button>
+            </div>
+          </div>
+        </section>
+        <section class="sidebar right">
+          <div class="panel">
+            <h2>Next</h2>
+            <div id="next-list" class="next-list">
+              <canvas class="next" width="120" height="120"></canvas>
+              <canvas class="next" width="120" height="120"></canvas>
+              <canvas class="next" width="120" height="120"></canvas>
+              <canvas class="next" width="120" height="120"></canvas>
+              <canvas class="next" width="120" height="120"></canvas>
+            </div>
+          </div>
+          <div class="panel stats">
+            <h2>Stats</h2>
+            <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+            <div class="stat"><span>Lines</span><strong id="lines">0</strong></div>
+            <div class="stat"><span>Level</span><strong id="level">1</strong></div>
+          </div>
+          <div class="panel actions">
+            <button id="btn-start" class="btn primary">Start</button>
+            <button id="btn-pause" class="btn">Pause</button>
+            <button id="btn-restart" class="btn">Restart</button>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <small>Built with plain HTML/CSS/JS</small>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+  </html>
+

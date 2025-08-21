@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0f1220;
+  color: #e6e8ef;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+header, footer {
+  text-align: center;
+  opacity: 0.9;
+}
+
+h1 {
+  margin: 8px 0 16px;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.game-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr 240px;
+  gap: 16px;
+  align-items: start;
+}
+
+.panel {
+  background: #171b2e;
+  border: 1px solid #2b3152;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #a9b4ff;
+  font-weight: 600;
+}
+
+.panel ul {
+  margin: 0;
+  padding-left: 16px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.board-wrap {
+  position: relative;
+  margin: 0 auto;
+}
+
+#board {
+  display: block;
+  background: linear-gradient(180deg, #0b0e1a, #12172b);
+  border: 2px solid #2b3152;
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 2px rgba(255,255,255,0.02), 0 20px 60px rgba(0,0,0,0.35);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(8, 10, 20, 0.72);
+  backdrop-filter: blur(2px);
+  border-radius: 12px;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay-inner {
+  text-align: center;
+}
+
+#overlay-text {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.next-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.stats .stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: #11162a;
+  border: 1px solid #242a47;
+  margin-bottom: 6px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #2b3152;
+  background: #151b33;
+  color: #e6e8ef;
+  cursor: pointer;
+  transition: transform 0.05s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  background: #1b2241;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #3947ff, #7b53ff);
+  border: none;
+}
+
+footer {
+  margin-top: 12px;
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .game-layout {
+    grid-template-columns: 1fr;
+  }
+  .board-wrap {
+    display: grid;
+    place-items: center;
+  }
+}
+
